@@ -66,6 +66,11 @@ microphone, trackpad, keyboard and the browser viewer work without it.
 - **Recording, clipboard, app switching, notifications** — the small things that
   make one device feel like a second screen instead of a demo.
 
+## Notes (long form)
+
+- **[A desktop in a browser tab: five things that broke](https://vgoapp.com/en/remotecrab/notes/desktop-in-a-browser-tab/)** — an Opus decoder permanently finalised by a zero-packet fill, a leaked file descriptor that stopped video after 31 hours, a sink stream pointing the wrong way, an extension orphaned by a rename, and a code that never expired.
+- **[远程桌面「屏幕是黑的」：五个真实故障](https://vgoapp.com/remotecrab/notes/desktop-in-a-browser-tab/)** — the same five, in Chinese.
+
 ## What it deliberately does not do
 
 - **No account.** There is no sign-up, no login, no user id.
